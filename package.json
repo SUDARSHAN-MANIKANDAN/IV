@@ -1,0 +1,24 @@
+{
+  "name": "student-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "papaparse": "^5.4.1",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "recharts": "^2.6.2",
+    "framer-motion": "^10.12.16"
+  },
+  "devDependencies": {
+    "vite": "^5.1.2",
+    "tailwindcss": "^4.1.16",
+    "@tailwindcss/postcss": "^2.0.0",
+    "postcss": "^8.4.31",
+    "autoprefixer": "^10.4.14"
+  }
+}
